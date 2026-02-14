@@ -1,0 +1,42 @@
+body {
+    background: linear-gradient(90deg, #172135, #294674, #121c28);
+    
+    
+
+}
+.header {
+    color: rgb(178, 183, 179);
+    position: absolute;
+    top: 45%;
+    left: 35%;
+    transform: translate(-50% -50%);
+    
+    
+
+}
+.container {
+    position: absolute;
+    top: 50%;
+    left: 35%;
+    transform: translate(-50% -50%);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+#zehler {
+    color: whitesmoke;
+
+}
+#versuch1 {
+    color: orange;
+}
+input {
+    color: black;
+    font-size: 15px;
+
+}
+button {
+    background-color: #0e71ea;
+    font-size: 20px;
+    border: 2px black double ;
+    border-radius: 12px;
+}

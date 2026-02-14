@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number guessing game</title>
+     <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    
+    <header class="header"><h3>Number guessing game</h3></header>    
+    <div class="container">
+        <h1 id="zehler">rate die Zahl</h1>
+        <h2 id="versuch1">Versuch:0</h2>
+        <form onsubmit ="number(); return false;">
+        <input id="Richtig" type="number" required placeholder="Hier Zahl eingeben">
+         <button>raten</button>
+        </form>
+    </div>
+
+    <script src="game.js"></script>
+ </body>
+</html>
